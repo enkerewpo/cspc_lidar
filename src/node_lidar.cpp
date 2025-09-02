@@ -115,7 +115,7 @@ void flushSerial()
 	if (len)
 	{
 		uint8_t *buffer = static_cast<uint8_t *>(alloca(len * sizeof(uint8_t)));
-		size_t bytes_read = node_lidar.serial_port->read_data(buffer, len);
+		node_lidar.serial_port->read_data(buffer, len);
 	}
 
 	sleep_ms(20);
@@ -124,7 +124,6 @@ void flushSerial()
 /*激光雷达启动状态判断函数*/
 bool lidar_state_judgment()
 {
-	static bool status_judge = false;     //整体状态判断
 	static bool lidar_flush = false;      //是否已经下发雷达启动指令
 	static bool wait_speed_right = false; //是否获取到调速信息
 	static bool lidar_start_flag = false; //下发雷达启动指令后的雷达反馈标志
@@ -148,7 +147,7 @@ bool lidar_state_judgment()
 	}
 	if(node_lidar.lidar_status.lidar_trap_restart)
 	{
-		printf("状态异常重新启动 %lld\n",lidar_status_time);
+		printf("状态异常重新启动 %lu\n",lidar_status_time);
 		
 		node_lidar.lidar_status.lidar_trap_restart = false;
 
@@ -156,6 +155,7 @@ bool lidar_state_judgment()
 		wait_speed_right = false;
 		lidar_flush = false;
 		lidar_start_flag = false;
+		(void)lidar_start_flag; // Suppress unused variable warning
 
 		lidar_status_time = current_times();
 		node_lidar.serial_port->write_data(end_lidar,4);
@@ -261,7 +261,7 @@ int read_forever()
 						node_lidar._lock.lock();
 						if((node_lidar.lidar_time.scan_time_current - node_lidar.lidar_time.scan_time_record) > 2000)
 						{
-							printf("full----- count=%d,time=%lld\n",scan_count,current_times());
+							printf("full----- count=%lu,time=%ld\n",scan_count,current_times());
 							node_lidar.lidar_time.scan_time_record = node_lidar.lidar_time.scan_time_current;
 						}
 						node_lidar.lidar_time.scan_start_time = node_lidar.lidar_time.tim_scan_start;
@@ -429,6 +429,7 @@ int send_lidar_data(LaserScan &outscan)
 		}
 	}
 	node_lidar._lock.unlock();
+	return 0;
 }
 
 /*设置串口信息的函数*/
@@ -514,22 +515,22 @@ void topic_callback(const std_msgs::msg::UInt16::SharedPtr msg)
 	printf("topic back----\n");
 	switch (msg->data)
 	{
-		/*启动雷达*/
-		/*case 1:
+		//启动雷达
+		case 1:
 			node_lidar.lidar_status.lidar_ready = true;
 			printf("ready to start lidar------\n");
-			break;*/
-		/*关闭雷达*/
-		/*case 2:
+			break;
+		//关闭雷达
+		case 2:
 			node_lidar.lidar_status.lidar_ready = false;
 			node_lidar.lidar_status.close_lidar = true;
 			node_lidar.serial_port->write_data(end_lidar,4);
-			break;*/
-		/*异常信息的反馈*/
-		/*case 3:
+			break;
+		//异常信息的反馈
+		case 3:
 			node_lidar.lidar_status.lidar_abnormal_state = 0;
-			break;*/
-		/*
+			break;
+		
 		default:
 			break;
 	}
@@ -538,6 +539,7 @@ void topic_callback(const std_msgs::msg::UInt16::SharedPtr msg)
 int topic_thread()
 {
 	rclcpp::spin(std::make_shared<MinimalSubscriber>());
+	return 0;
 }
 
 int node_start(int argc, char **argv)
@@ -547,24 +549,23 @@ int node_start(int argc, char **argv)
 	rclcpp::init(argc, argv);
 	auto node = rclcpp::Node::make_shared("c1ct_d2");
 	
-	node->declare_parameter("port");
+	node->declare_parameter<std::string>("port", "/dev/ttyUSB0");
   	node->get_parameter("port", node_lidar.lidar_general_info.port);
 	
-	node->declare_parameter("baudrate");
+	node->declare_parameter<int>("baudrate", 115200);
   	node->get_parameter("baudrate", node_lidar.lidar_general_info.m_SerialBaudrate);
 
-	node->declare_parameter("frame_id");
+	node->declare_parameter<std::string>("frame_id", "laser_frame");
   	node->get_parameter("frame_id", node_lidar.lidar_general_info.frame_id);
 	
-	node->declare_parameter("version");
+	node->declare_parameter<int>("version", 1);
   	node->get_parameter("version", node_lidar.lidar_general_info.version);
 	//std::string frame_id = "base_scan";
 	rclcpp::Publisher<std_msgs::msg::String>::SharedPtr error_pub;
 	error_pub = node->create_publisher<std_msgs::msg::String>("lsd_error", 10);
 	std_msgs::msg::String pubdata;
-	/*
-	auto subscription_ = node->create_subscription<std_msgs::msg::UInt16>(
-      "lidar_status", 10, topic_callback);*/
+	// auto subscription_ = node->create_subscription<std_msgs::msg::UInt16>(
+	//     "lidar_status", 10, topic_callback);
 	
 	
 	bool ret_init = initialize();
@@ -589,9 +590,8 @@ int node_start(int argc, char **argv)
 	t2.detach();
 
 	/*处理雷达数据的线程*/
-	/*
-	thread t2(data_handling(node));
-	t2.detach();*/
+	// thread t2(data_handling(node));
+	// t2.detach();
 	
 	node_lidar.lidar_status.lidar_ready = true;
 	
@@ -599,32 +599,31 @@ int node_start(int argc, char **argv)
 	
 	while(rclcpp::ok())
 	{
-		/*
-		if(node_lidar.lidar_status.lidar_abnormal_state != 0)
-		{
-			if(node_lidar.lidar_status.lidar_abnormal_state & 0x01)
-			{
-				pubdata.data="node_lidar is trapped\n";
-				error_pub->publish(pubdata);
-				printf("异常状态1---trapped\n");
-			}
-			if(node_lidar.lidar_status.lidar_abnormal_state & 0x02)
-			{
-				pubdata.data="node_lidar frequence abnormal\n";
-				error_pub->publish(pubdata);
-				printf("异常状态2---frequence abnormal\n");
-			}
-			if(node_lidar.lidar_status.lidar_abnormal_state & 0x04)
-			{
-				pubdata.data="node_lidar is blocked\n";
-				error_pub->publish(pubdata);
-				printf("异常状态3---blocked\n");
-			}
-			node_lidar.serial_port->write_data(end_lidar,4);
-			node_lidar.lidar_status.lidar_ready = false;
-
-			sleep(1);
-		}*/
+		// if(node_lidar.lidar_status.lidar_abnormal_state != 0)
+		// {
+		//	if(node_lidar.lidar_status.lidar_abnormal_state & 0x01)
+		//	{
+		//		pubdata.data="node_lidar is trapped\n";
+		//		error_pub->publish(pubdata);
+		//		printf("异常状态1---trapped\n");
+		//	}
+		//	if(node_lidar.lidar_status.lidar_abnormal_state & 0x02)
+		//	{
+		//		pubdata.data="node_lidar frequence abnormal\n";
+		//		error_pub->publish(pubdata);
+		//		printf("异常状态2---frequence abnormal\n");
+		//	}
+		//	if(node_lidar.lidar_status.lidar_abnormal_state & 0x04)
+		//	{
+		//		pubdata.data="node_lidar is blocked\n";
+		//		error_pub->publish(pubdata);
+		//		printf("异常状态3---blocked\n");
+		//	}
+		//	node_lidar.serial_port->write_data(end_lidar,4);
+		//	node_lidar.lidar_status.lidar_ready = false;
+		//
+		//	sleep(1);
+		// }
 		LaserScan scan;
 		if(data_handling(scan))
 		{
@@ -644,7 +643,7 @@ int node_start(int argc, char **argv)
 			scan_msg->time_increment = scan.config.time_increment;
 			scan_msg->range_min = scan.config.min_range;
 			scan_msg->range_max = scan.config.max_range;
-			for(int i=0; i < scan.points.size(); i++) {
+			for(size_t i=0; i < scan.points.size(); i++) {
 				scan_msg->ranges[i] = scan.points[i].range;
 				scan_msg->intensities[i] = scan.points[i].intensity;
 			}
