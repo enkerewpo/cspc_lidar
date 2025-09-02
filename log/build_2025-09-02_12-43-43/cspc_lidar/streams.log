@@ -1,0 +1,473 @@
+[0.010s] Invoking command in '/home/wheatfox/Documents/cspc_lidar_sdk_ros2/build/cspc_lidar': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wheatfox/Documents/cspc_lidar_sdk_ros2 -DCMAKE_INSTALL_PREFIX=/home/wheatfox/Documents/cspc_lidar_sdk_ros2/install/cspc_lidar
+[0.106s] -- The C compiler identification is GNU 11.4.0
+[0.185s] -- The CXX compiler identification is GNU 11.4.0
+[0.195s] -- Detecting C compiler ABI info
+[0.263s] -- Detecting C compiler ABI info - done
+[0.267s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.268s] -- Detecting C compile features
+[0.268s] -- Detecting C compile features - done
+[0.271s] -- Detecting CXX compiler ABI info
+[0.338s] -- Detecting CXX compiler ABI info - done
+[0.343s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.343s] -- Detecting CXX compile features
+[0.344s] -- Detecting CXX compile features - done
+[0.349s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.462s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.542s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[0.592s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.597s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.607s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.621s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.637s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.685s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.689s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.779s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.801s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.834s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.844s] -- Looking for pthread.h
+[0.916s] -- Looking for pthread.h - found
+[0.916s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.980s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.981s] -- Found Threads: TRUE  
+[1.040s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.072s] -- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[1.104s] -- Checking for module 'eigen3'
+[1.116s] --   Found eigen3, version 3.4.0
+[1.148s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.148s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.169s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization 
+[1.184s] -- Checking for module 'flann'
+[1.196s] --   Found flann, version 1.9.1
+[1.232s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[1.233s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.262s] -- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so  
+[1.267s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX 
+[1.402s] -- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1") 
+[1.402s] -- Found MPI: TRUE (found version "3.1") found components: C 
+[1.405s] -- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") 
+[1.412s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[1.424s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37") 
+[1.451s] -- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+[1.538s] -- Found X11: /usr/include   
+[1.539s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[1.617s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[1.617s] -- Looking for gethostbyname
+[1.686s] -- Looking for gethostbyname - found
+[1.686s] -- Looking for connect
+[1.756s] -- Looking for connect - found
+[1.756s] -- Looking for remove
+[1.837s] -- Looking for remove - found
+[1.837s] -- Looking for shmat
+[1.915s] -- Looking for shmat - found
+[1.915s] -- Looking for IceConnectionNumber in ICE
+[1.979s] -- Looking for IceConnectionNumber in ICE - found
+[2.057s] -- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.4.7") 
+[2.059s] -- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so  
+[2.061s] -- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.3") 
+[2.063s] -- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.2.5") 
+[2.121s] -- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") 
+[2.127s] -- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.3.0")  
+[2.130s] -- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.11.1") 
+[2.135s] -- Found utf8cpp: /usr/include/utf8cpp  
+[2.209s] -- Checking for module 'libusb-1.0'
+[2.221s] --   Found libusb-1.0, version 1.0.25
+[2.256s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[2.257s] -- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+[2.257s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.320s] -- Found OpenNI2: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+[2.320s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.320s] [0m** WARNING ** io features related to pcap will be disabled[0m
+[2.433s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.437s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.442s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.566s] -- Found Qhull version 8.0.2
+[2.697s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.807s] -- looking for PCL_COMMON
+[2.808s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[2.808s] -- looking for PCL_KDTREE
+[2.809s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[2.809s] -- looking for PCL_OCTREE
+[2.810s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[2.810s] -- looking for PCL_SEARCH
+[2.810s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[2.810s] -- looking for PCL_SAMPLE_CONSENSUS
+[2.811s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[2.811s] -- looking for PCL_FILTERS
+[2.811s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[2.812s] -- looking for PCL_2D
+[2.812s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[2.812s] -- looking for PCL_GEOMETRY
+[2.812s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[2.812s] -- looking for PCL_IO
+[2.812s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[2.813s] -- looking for PCL_FEATURES
+[2.813s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[2.813s] -- looking for PCL_ML
+[2.814s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[2.814s] -- looking for PCL_SEGMENTATION
+[2.814s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[2.815s] -- looking for PCL_VISUALIZATION
+[2.815s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[2.815s] -- looking for PCL_SURFACE
+[2.816s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[2.816s] -- looking for PCL_REGISTRATION
+[2.816s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[2.817s] -- looking for PCL_KEYPOINTS
+[2.817s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[2.817s] -- looking for PCL_TRACKING
+[2.818s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[2.818s] -- looking for PCL_RECOGNITION
+[2.818s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[2.819s] -- looking for PCL_STEREO
+[2.819s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[2.819s] -- looking for PCL_APPS
+[2.820s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[2.820s] -- looking for PCL_IN_HAND_SCANNER
+[2.820s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[2.820s] -- looking for PCL_MODELER
+[2.820s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[2.820s] -- looking for PCL_POINT_CLOUD_EDITOR
+[2.821s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[2.821s] -- looking for PCL_OUTOFCORE
+[2.822s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[2.822s] -- looking for PCL_PEOPLE
+[2.822s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[2.823s] -- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL (Required is at least version "1.10") 
+[2.826s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.939s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.947s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.947s] -- Configured cppcheck include dirs: /home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar
+[2.948s] -- Configured cppcheck exclude dirs and/or files: 
+[2.956s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.956s] -- Configured cpplint exclude dirs and/or files: 
+[2.958s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.960s] -- Added test 'lint_cmake' to check CMake code style
+[2.961s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.969s] -- Added test 'uncrustify' to check C / C++ code style
+[2.969s] -- Configured uncrustify additional arguments: 
+[2.970s] -- Added test 'xmllint' to check XML markup files
+[2.972s] -- Configuring done
+[2.985s] -- Generating done
+[2.989s] -- Build files have been written to: /home/wheatfox/Documents/cspc_lidar_sdk_ros2/build/cspc_lidar
+[3.002s] Invoked command in '/home/wheatfox/Documents/cspc_lidar_sdk_ros2/build/cspc_lidar' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/wheatfox/Documents/cspc_lidar_sdk_ros2 -DCMAKE_INSTALL_PREFIX=/home/wheatfox/Documents/cspc_lidar_sdk_ros2/install/cspc_lidar
+[3.004s] Invoking command in '/home/wheatfox/Documents/cspc_lidar_sdk_ros2/build/cspc_lidar': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wheatfox/Documents/cspc_lidar_sdk_ros2/build/cspc_lidar -- -j6 -l6
+[3.339s] [ 11%] [32mBuilding CXX object CMakeFiles/cspc_lidar.dir/src/lidar_information.cpp.o[0m
+[3.339s] [ 33%] [32mBuilding CXX object CMakeFiles/cspc_lidar.dir/src/mtime.cpp.o[0m
+[3.339s] [ 33%] [32mBuilding CXX object CMakeFiles/cspc_lidar.dir/src/main.cpp.o[0m
+[3.339s] [ 44%] [32mBuilding CXX object CMakeFiles/cspc_lidar.dir/src/lidar_data_processing.cpp.o[0m
+[3.339s] [ 55%] [32mBuilding CXX object CMakeFiles/cspc_lidar.dir/src/point_cloud_optimize.cpp.o[0m
+[3.341s] [ 66%] [32mBuilding CXX object CMakeFiles/cspc_lidar.dir/src/node_lidar.cpp.o[0m
+[3.460s] [ 77%] [32mBuilding CXX object CMakeFiles/cspc_lidar.dir/src/serial_port.cpp.o[0m
+[3.714s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:517:17:[m[K [01;35m[Kwarning: [m[K"/*" within comment [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wcomment-Wcomment]8;;[m[K]
+[3.714s]   517 |                 /*启动雷达*/
+[3.714s]       |                  
+[5.734s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:[m[K In function ‘[01m[Kvoid flushSerial()[m[K’:
+[5.734s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:118:24:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kbytes_read[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.734s]   118 |                 size_t [01;35m[Kbytes_read[m[K = node_lidar.serial_port->read_data(buffer, len);
+[5.734s]       |                        [01;35m[K^~~~~~~~~~[m[K
+[5.735s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:[m[K In function ‘[01m[Kbool lidar_state_judgment()[m[K’:
+[5.735s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:151:45:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%lld[m[K’ expects argument of type ‘[01m[Klong long int[m[K’, but argument 2 has type ‘[01m[Kuint64_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[5.735s]   151 |                 printf("状态异常重新启动 [01;35m[K%lld[m[K\n",[32m[Klidar_status_time[m[K);
+[5.736s]       |                                          [01;35m[K~~~^[m[K    [32m[K~~~~~~~~~~~~~~~~~[m[K
+[5.736s]       |                                             [01;35m[K|[m[K    [32m[K|[m[K
+[5.736s]       |                                             [01;35m[K|[m[K    [32m[Kuint64_t {aka long unsigned int}[m[K
+[5.736s]       |                                             [01;35m[Klong long int[m[K
+[5.736s]       |                                          [32m[K%ld[m[K
+[5.736s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:127:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kstatus_judge[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.736s]   127 |         static bool [01;35m[Kstatus_judge[m[K = false;     //整体状态判断
+[5.736s]       |                     [01;35m[K^~~~~~~~~~~~[m[K
+[5.736s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:130:21:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Klidar_start_flag[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[5.736s]   130 |         static bool [01;35m[Klidar_start_flag[m[K = false; //下发雷达启动指令后的雷达反馈标志
+[5.736s]       |                     [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[5.736s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:[m[K In function ‘[01m[Kint read_forever()[m[K’:
+[5.736s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:264:82:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 2 has type ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[5.737s]   264 |                                                         printf("full----- count=[01;35m[K%d[m[K,time=%lld\n",[32m[Kscan_count[m[K,current_times());
+[5.737s]       |                                                                                 [01;35m[K~^[m[K              [32m[K~~~~~~~~~~[m[K
+[5.737s]       |                                                                                  [01;35m[K|[m[K              [32m[K|[m[K
+[5.737s]       |                                                                                  [01;35m[Kint[m[K            [32m[Ksize_t {aka long unsigned int}[m[K
+[5.737s]       |                                                                                 [32m[K%ld[m[K
+[5.737s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:264:92:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%lld[m[K’ expects argument of type ‘[01m[Klong long int[m[K’, but argument 3 has type ‘[01m[Kint64_t[m[K’ {aka ‘[01m[Klong int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[5.737s]   264 |                                                         printf("full----- count=%d,time=[01;35m[K%lld[m[K\n",scan_count,[32m[Kcurrent_times()[m[K);
+[5.739s]       |                                                                                         [01;35m[K~~~^[m[K               [32m[K~~~~~~~~~~~~~~~[m[K
+[5.739s]       |                                                                                            [01;35m[K|[m[K                            [32m[K|[m[K
+[5.739s]       |                                                                                            [01;35m[Klong long int[m[K                [32m[Kint64_t {aka long int}[m[K
+[5.739s]       |                                                                                         [32m[K%ld[m[K
+[5.739s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:[m[K In function ‘[01m[Kint send_lidar_data(LaserScan&)[m[K’:
+[5.739s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:432:1:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+[5.739s]   432 | [01;35m[K}[m[K
+[5.739s]       | [01;35m[K^[m[K
+[5.742s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:[m[K In function ‘[01m[Kint topic_thread()[m[K’:
+[5.742s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:541:1:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+[5.742s]   541 | [01;35m[K}[m[K
+[5.742s]       | [01;35m[K^[m[K
+[5.742s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:[m[K In function ‘[01m[Kint node_start(int, char**)[m[K’:
+[5.742s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:550:32:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::declare_parameter(const char [5])[m[K’
+[5.743s]   550 |         [01;31m[Knode->declare_parameter("port")[m[K;
+[5.743s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[5.743s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.743s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.743s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.743s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/node_lidar.h:15[m[K,
+[5.743s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:7[m[K:
+[5.743s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:421:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ParameterT> auto rclcpp::Node::declare_parameter(const string&, const ParameterT&, const ParameterDescriptor&, bool)[m[K’
+[5.744s]   421 |   [01;36m[Kdeclare_parameter[m[K(
+[5.744s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.744s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:421:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[5.744s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:550:32:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+[5.744s]   550 |         [01;36m[Knode->declare_parameter("port")[m[K;
+[5.744s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[5.744s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.744s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.744s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.744s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/node_lidar.h:15[m[K,
+[5.744s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:7[m[K:
+[5.744s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:434:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ParameterT> auto rclcpp::Node::declare_parameter(const string&, const ParameterDescriptor&, bool)[m[K’
+[5.744s]   434 |   [01;36m[Kdeclare_parameter[m[K(
+[5.744s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.744s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:434:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[5.744s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:550:32:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[KParameterT[m[K’
+[5.749s]   550 |         [01;36m[Knode->declare_parameter("port")[m[K;
+[5.749s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[5.749s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.749s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.749s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.749s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/node_lidar.h:15[m[K,
+[5.750s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:7[m[K:
+[5.750s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:366:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&, const rclcpp::ParameterValue&, const ParameterDescriptor&, bool)[m[K’
+[5.750s]   366 |   [01;36m[Kdeclare_parameter[m[K(
+[5.750s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.750s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:366:3:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+[5.750s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:391:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&, rclcpp::ParameterType, const ParameterDescriptor&, bool)[m[K’
+[5.750s]   391 |   [01;36m[Kdeclare_parameter[m[K(
+[5.750s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.750s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:391:3:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+[5.750s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:553:32:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::declare_parameter(const char [9])[m[K’
+[5.750s]   553 |         [01;31m[Knode->declare_parameter("baudrate")[m[K;
+[5.750s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[5.750s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.750s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.750s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.750s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/node_lidar.h:15[m[K,
+[5.750s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:7[m[K:
+[5.750s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:421:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ParameterT> auto rclcpp::Node::declare_parameter(const string&, const ParameterT&, const ParameterDescriptor&, bool)[m[K’
+[5.750s]   421 |   [01;36m[Kdeclare_parameter[m[K(
+[5.750s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.751s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:421:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[5.751s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:553:32:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+[5.751s]   553 |         [01;36m[Knode->declare_parameter("baudrate")[m[K;
+[5.751s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[5.751s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.751s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.751s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.751s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/node_lidar.h:15[m[K,
+[5.751s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:7[m[K:
+[5.751s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:434:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ParameterT> auto rclcpp::Node::declare_parameter(const string&, const ParameterDescriptor&, bool)[m[K’
+[5.751s]   434 |   [01;36m[Kdeclare_parameter[m[K(
+[5.751s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.751s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:434:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[5.751s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:553:32:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[KParameterT[m[K’
+[5.751s]   553 |         [01;36m[Knode->declare_parameter("baudrate")[m[K;
+[5.751s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[5.751s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.751s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.751s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.751s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/node_lidar.h:15[m[K,
+[5.751s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:7[m[K:
+[5.751s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:366:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&, const rclcpp::ParameterValue&, const ParameterDescriptor&, bool)[m[K’
+[5.751s]   366 |   [01;36m[Kdeclare_parameter[m[K(
+[5.751s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.752s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:366:3:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+[5.752s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:391:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&, rclcpp::ParameterType, const ParameterDescriptor&, bool)[m[K’
+[5.752s]   391 |   [01;36m[Kdeclare_parameter[m[K(
+[5.752s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.752s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:391:3:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+[5.752s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:556:32:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::declare_parameter(const char [9])[m[K’
+[5.752s]   556 |         [01;31m[Knode->declare_parameter("frame_id")[m[K;
+[5.752s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[5.752s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.752s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.752s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.752s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/node_lidar.h:15[m[K,
+[5.752s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:7[m[K:
+[5.752s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:421:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ParameterT> auto rclcpp::Node::declare_parameter(const string&, const ParameterT&, const ParameterDescriptor&, bool)[m[K’
+[5.752s]   421 |   [01;36m[Kdeclare_parameter[m[K(
+[5.752s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.752s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:421:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[5.752s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:556:32:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+[5.752s]   556 |         [01;36m[Knode->declare_parameter("frame_id")[m[K;
+[5.752s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[5.752s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.752s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.752s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.752s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/node_lidar.h:15[m[K,
+[5.752s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:7[m[K:
+[5.752s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:434:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ParameterT> auto rclcpp::Node::declare_parameter(const string&, const ParameterDescriptor&, bool)[m[K’
+[5.752s]   434 |   [01;36m[Kdeclare_parameter[m[K(
+[5.752s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.752s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:434:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[5.752s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:556:32:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[KParameterT[m[K’
+[5.752s]   556 |         [01;36m[Knode->declare_parameter("frame_id")[m[K;
+[5.752s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[5.753s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.753s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.753s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.753s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/node_lidar.h:15[m[K,
+[5.753s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:7[m[K:
+[5.753s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:366:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&, const rclcpp::ParameterValue&, const ParameterDescriptor&, bool)[m[K’
+[5.753s]   366 |   [01;36m[Kdeclare_parameter[m[K(
+[5.753s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.753s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:366:3:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+[5.753s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:391:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&, rclcpp::ParameterType, const ParameterDescriptor&, bool)[m[K’
+[5.753s]   391 |   [01;36m[Kdeclare_parameter[m[K(
+[5.753s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.753s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:391:3:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+[5.753s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:559:32:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::declare_parameter(const char [8])[m[K’
+[5.753s]   559 |         [01;31m[Knode->declare_parameter("version")[m[K;
+[5.753s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[5.753s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.753s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.753s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.753s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/node_lidar.h:15[m[K,
+[5.753s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:7[m[K:
+[5.753s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:421:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ParameterT> auto rclcpp::Node::declare_parameter(const string&, const ParameterT&, const ParameterDescriptor&, bool)[m[K’
+[5.753s]   421 |   [01;36m[Kdeclare_parameter[m[K(
+[5.753s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.753s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:421:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[5.753s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:559:32:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+[5.753s]   559 |         [01;36m[Knode->declare_parameter("version")[m[K;
+[5.753s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[5.753s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.753s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.753s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.753s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/node_lidar.h:15[m[K,
+[5.754s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:7[m[K:
+[5.754s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:434:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ParameterT> auto rclcpp::Node::declare_parameter(const string&, const ParameterDescriptor&, bool)[m[K’
+[5.754s]   434 |   [01;36m[Kdeclare_parameter[m[K(
+[5.754s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.754s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:434:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[5.754s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:559:32:[m[K [01;36m[Knote: [m[K  couldn’t deduce template parameter ‘[01m[KParameterT[m[K’
+[5.754s]   559 |         [01;36m[Knode->declare_parameter("version")[m[K;
+[5.754s]       |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[5.754s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.754s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.754s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.754s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/node_lidar.h:15[m[K,
+[5.754s]                  from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:7[m[K:
+[5.754s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:366:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&, const rclcpp::ParameterValue&, const ParameterDescriptor&, bool)[m[K’
+[5.754s]   366 |   [01;36m[Kdeclare_parameter[m[K(
+[5.754s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.754s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:366:3:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+[5.754s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:391:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconst rclcpp::ParameterValue& rclcpp::Node::declare_parameter(const string&, rclcpp::ParameterType, const ParameterDescriptor&, bool)[m[K’
+[5.754s]   391 |   [01;36m[Kdeclare_parameter[m[K(
+[5.754s]       |   [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[5.754s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:391:3:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+[5.760s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:647:40:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<LaserPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[5.760s]   647 |                         for(int i=0; [01;35m[Ki < scan.points.size()[m[K; i++) {
+[5.760s]       |                                      [01;35m[K~~^~~~~~~~~~~~~~~~~~~~[m[K
+[5.777s] In file included from [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/serial_port.cpp:12[m[K:
+[5.778s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/serial_port.h:[m[K In constructor ‘[01m[KSerial_Port::Serial_Port(const string&, uint32_t, Timeout, bytesize_t, parity_t, stopbits_t, flowcontrol_t)[m[K’:
+[5.778s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/serial_port.h:102:14:[m[K [01;35m[Kwarning: [m[K‘[01m[KSerial_Port::bytesize_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.778s]   102 |   bytesize_t [01;35m[Kbytesize_[m[K;       // Size of the bytes
+[5.778s]       |              [01;35m[K^~~~~~~~~[m[K
+[5.778s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/include/cspc_lidar/serial_port.h:101:12:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kparity_t Serial_Port::parity_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.778s]   101 |   parity_t [01;35m[Kparity_[m[K;           // Parity
+[5.778s]       |            [01;35m[K^~~~~~~[m[K
+[5.778s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/serial_port.cpp:31:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[5.778s]    31 | [01;35m[KSerial_Port[m[K::Serial_Port(const string &port, uint32_t baudrate, Timeout timeout,
+[5.778s]       | [01;35m[K^~~~~~~~~~~[m[K
+[5.780s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:[m[K In member function ‘[01m[Kvoid Point_cloud_optimize::PointCloudFilter(LaserScan*)[m[K’:
+[5.780s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:25:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<LaserPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[5.780s]    25 |         for (i0 = 0; [01;35m[Ki0 < Scan->points.size()[m[K; i0++)
+[5.780s]       |                      [01;35m[K~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[5.780s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:28:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<LaserPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[5.780s]    28 |                 i1 = [01;35m[Ki1 < Scan->points.size()[m[K ? i1 : i1 - Scan->points.size();
+[5.780s]       |                      [01;35m[K~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[5.780s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:30:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<LaserPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[5.780s]    30 |                 i2 = [01;35m[Ki2 < Scan->points.size()[m[K ? i2 : i2 - Scan->points.size();
+[5.780s]       |                      [01;35m[K~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[5.780s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:32:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<LaserPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[5.780s]    32 |                 i3 = [01;35m[Ki3 < Scan->points.size()[m[K ? i3 : i3 - Scan->points.size();
+[5.780s]       |                      [01;35m[K~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[5.781s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/serial_port.cpp:[m[K In member function ‘[01m[Kbool Serial_Port::setBaudrate(long unsigned int)[m[K’:
+[5.781s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/serial_port.cpp:578:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Knew_baud[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.781s]   578 |   speed_t [01;35m[Knew_baud[m[K = static_cast<speed_t>(baudrate);
+[5.781s]       |           [01;35m[K^~~~~~~~[m[K
+[5.784s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:155:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<LaserPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[5.784s]   155 |         for (i0 = 0; [01;35m[Ki0 < Scan->points.size()[m[K; i0++)
+[5.784s]       |                      [01;35m[K~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[5.784s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:158:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<LaserPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[5.784s]   158 |                 i1 = [01;35m[Ki1 < Scan->points.size()[m[K ? i1 : i1 - Scan->points.size();
+[5.784s]       |                      [01;35m[K~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[5.784s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:160:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<LaserPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[5.784s]   160 |                 i2 = [01;35m[Ki2 < Scan->points.size()[m[K ? i2 : i2 - Scan->points.size();
+[5.784s]       |                      [01;35m[K~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[5.784s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:162:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<LaserPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[5.784s]   162 |                 i3 = [01;35m[Ki3 < Scan->points.size()[m[K ? i3 : i3 - Scan->points.size();
+[5.784s]       |                      [01;35m[K~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[5.784s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:164:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<LaserPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[5.784s]   164 |                 i4 = [01;35m[Ki4 < Scan->points.size()[m[K ? i4 : i4 - Scan->points.size();
+[5.784s]       |                      [01;35m[K~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[5.784s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:[m[K In member function ‘[01m[Kint Point_cloud_optimize::UltrasonicSimRanging(LaserPoint&)[m[K’:
+[5.784s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:228:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ki[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.784s]   228 |         int [01;35m[Ki[m[K, index;
+[5.784s]       |             [01;35m[K^[m[K
+[5.785s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:229:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktempdep[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.785s]   229 |         short [01;35m[Ktempdep[m[K;
+[5.785s]       |               [01;35m[K^~~~~~~[m[K
+[5.785s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:253:1:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+[5.785s]   253 | [01;35m[K}[m[K
+[5.785s]       | [01;35m[K^[m[K
+[5.785s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:[m[K In member function ‘[01m[Kvoid Point_cloud_optimize::lidar_blocked_judge(int)[m[K’:
+[5.786s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:341:60:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 3 has type ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[5.786s]   341 |                 printf("lidar 雷达被严重遮挡百分之七十 %d,[01;35m[K%d[m[K\n",node_lidar.lidar_block.lidar_zero_count,[32m[Knode_lidar.scan_node_count[m[K);
+[5.786s]       |                                                           [01;35m[K~^[m[K                                            [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.786s]       |                                                            [01;35m[K|[m[K                                                       [32m[K|[m[K
+[5.786s]       |                                                            [01;35m[Kint[m[K                                                     [32m[Ksize_t {aka long unsigned int}[m[K
+[5.786s]       |                                                           [32m[K%ld[m[K
+[5.787s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:[m[K In member function ‘[01m[Kvoid Point_cloud_optimize::lidar_blocked_init()[m[K’:
+[5.787s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:404:69:[m[K [01;35m[Kwarning: [m[Ksuggest parentheses around ‘[01m[K&&[m[K’ within ‘[01m[K||[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses-Wparentheses]8;;[m[K]
+[5.787s]   404 |                         if((angle >= 0 && angle < 90)|| [01;35m[Kangle > 270 && angle <=360[m[K){
+[5.787s]       |                                                         [01;35m[K~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[5.787s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/point_cloud_optimize.cpp:375:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktemp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.787s]   375 |         float r, d, [01;35m[Ktemp[m[K;
+[5.787s]       |                     [01;35m[K^~~~[m[K
+[5.790s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/lidar_data_processing.cpp:[m[K In member function ‘[01m[Kresult_t Lidar_Data_Processing::waitSpeedRight(uint8_t, uint64_t)[m[K’:
+[5.790s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/lidar_data_processing.cpp:94:56:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kcmd[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.790s]    94 | result_t Lidar_Data_Processing::waitSpeedRight([01;35m[Kuint8_t cmd[m[K,uint64_t timeout)
+[5.790s]       |                                                [01;35m[K~~~~~~~~^~~[m[K
+[5.790s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/lidar_data_processing.cpp:[m[K In member function ‘[01m[Kresult_t Lidar_Data_Processing::waitResponseHeader(uint8_t, uint64_t)[m[K’:
+[5.790s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/lidar_data_processing.cpp:366:28:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 4 has type ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[5.790s]   366 |       printf("data**%d,%d,[01;35m[K%d[m[K\n",check_sum_cal,recvBuffer[remainSize-1],[32m[KremainSize[m[K);
+[5.790s]       |                           [01;35m[K~^[m[K                                           [32m[K~~~~~~~~~~[m[K
+[5.790s]       |                            [01;35m[K|[m[K                                           [32m[K|[m[K
+[5.790s]       |                            [01;35m[Kint[m[K                                         [32m[Ksize_t {aka long unsigned int}[m[K
+[5.791s]       |                           [32m[K%ld[m[K
+[5.796s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/lidar_data_processing.cpp:[m[K In member function ‘[01m[Kresult_t Lidar_Data_Processing::waitPackage_coin(node_info*, uint32_t)[m[K’:
+[5.796s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/lidar_data_processing.cpp:858:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kk[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.796s]   858 |     int [01;35m[Kk[m[K;
+[5.797s]       |         [01;35m[K^[m[K
+[5.797s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/lidar_data_processing.cpp:758:11:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[KAngleCorrectForDistance[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[5.797s]   758 |   int32_t [01;35m[KAngleCorrectForDistance[m[K = 0;
+[5.797s]       |           [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.797s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/lidar_data_processing.cpp:760:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kpackage_type[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.797s]   760 |   uint8_t [01;35m[Kpackage_type[m[K = 0;
+[5.797s]       |           [01;35m[K^~~~~~~~~~~~[m[K
+[5.797s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/lidar_data_processing.cpp:762:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kstart[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.797s]   762 |   uint16_t [01;35m[Kstart[m[K;
+[5.797s]       |            [01;35m[K^~~~~[m[K
+[5.797s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/lidar_data_processing.cpp:763:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kstop[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.797s]   763 |   uint16_t [01;35m[Kstop[m[K;
+[5.797s]       |            [01;35m[K^~~~[m[K
+[6.136s] [ 88%] [32mBuilding CXX object CMakeFiles/cspc_lidar.dir/src/timer.cpp.o[0m
+[6.162s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/serial_port.cpp:[m[K In member function ‘[01m[Kbool Serial_Port::setCustomBaudRate(long unsigned int)[m[K’:
+[6.162s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/serial_port.cpp:571:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+[6.162s]   571 | [01;35m[K}[m[K
+[6.162s]       | [01;35m[K^[m[K
+[7.612s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:[m[K At global scope:
+[7.613s] [01m[K/home/wheatfox/Documents/cspc_lidar_sdk_ros2/src/node_lidar.cpp:127:21:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstatus_judge[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[7.613s]   127 |         static bool [01;35m[Kstatus_judge[m[K = false;     //整体状态判断
+[7.613s]       |                     [01;35m[K^~~~~~~~~~~~[m[K
+[7.651s] gmake[2]: *** [CMakeFiles/cspc_lidar.dir/build.make:132: CMakeFiles/cspc_lidar.dir/src/node_lidar.cpp.o] Error 1
+[7.651s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/cspc_lidar.dir/all] Error 2
+[7.651s] gmake: *** [Makefile:146: all] Error 2
+[7.654s] Invoked command in '/home/wheatfox/Documents/cspc_lidar_sdk_ros2/build/cspc_lidar' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wheatfox/Documents/cspc_lidar_sdk_ros2/build/cspc_lidar -- -j6 -l6
