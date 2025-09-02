@@ -1,2 +1,0 @@
-Invoking command in '/home/wheatfox/Documents/cspc_lidar_sdk_ros2/build/cspc_lidar': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wheatfox/Documents/cspc_lidar_sdk_ros2/build/cspc_lidar -- -j6 -l6
-Invoked command in '/home/wheatfox/Documents/cspc_lidar_sdk_ros2/build/cspc_lidar' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/wheatfox/Documents/cspc_lidar_sdk_ros2/build/cspc_lidar -- -j6 -l6
