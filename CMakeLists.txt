@@ -46,6 +46,21 @@ install(TARGETS
   cspc_lidar
   DESTINATION lib/${PROJECT_NAME})
 
+# Install launch files
+install(DIRECTORY launch/
+  DESTINATION share/${PROJECT_NAME}/launch
+  FILES_MATCHING PATTERN "*.launch.py")
+
+# Install rviz config files
+install(DIRECTORY rviz/
+  DESTINATION share/${PROJECT_NAME}/rviz
+  FILES_MATCHING PATTERN "*.rviz")
+
+# Install parameter files
+install(DIRECTORY params/
+  DESTINATION share/${PROJECT_NAME}/params
+  FILES_MATCHING PATTERN "*.yaml")
+
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
   ament_lint_auto_find_test_dependencies()

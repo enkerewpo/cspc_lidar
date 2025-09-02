@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include <getopt.h>
 #include "node_lidar.h"
 
@@ -91,7 +92,38 @@ int main(int argc, char **argv)
 	fflush(stdout);
 
 	node_lidar.lidar_general_info.version = 4;
-	parse_args(argc, argv);
+	
+	// 过滤掉ROS2参数，只保留自定义参数
+	int custom_argc = 0;
+	char** custom_argv = new char*[argc + 1];
+	
+	for (int i = 0; i < argc; i++) {
+		// 跳过ROS2标准参数
+		if (strcmp(argv[i], "--ros-args") == 0) {
+			// 跳过--ros-args及其后续参数直到下一个非ROS2参数
+			i++; // 跳过--ros-args
+			while (i < argc && (strncmp(argv[i], "--", 2) == 0 || strncmp(argv[i], "__", 2) == 0)) {
+				i++; // 跳过ROS2参数
+			}
+			i--; // 回退一个，因为外层循环会自增
+			continue;
+		}
+		if (strncmp(argv[i], "--params-file", 13) == 0) {
+			i++; // 跳过参数值
+			continue;
+		}
+		if (strncmp(argv[i], "__", 2) == 0) {
+			continue; // 跳过ROS2内部参数
+		}
+		
+		custom_argv[custom_argc] = argv[i];
+		custom_argc++;
+	}
+	custom_argv[custom_argc] = nullptr;
+	
+	parse_args(custom_argc, custom_argv);
 
-	node_start(argc, argv);
+	node_start(argc, argv); // 传递原始参数给ROS2
+	
+	delete[] custom_argv;
 }                                                                                                           
